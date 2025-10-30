@@ -1,0 +1,85 @@
+@font-face {
+  font-family:"Technology";
+  src: url("../technology/Technology-Bold.ttf") format("truetype");
+
+}
+
+body {
+  margin: 0;
+  background: #f2f3f7;
+  display: flex;
+  font-family: "Technology", sans-serif;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: 
+  linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), /* dark overlay */
+  url("../images/court.jpg") center/cover no-repeat; /* replace with your image */
+  backdrop-filter: blur(3px);
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  background: #1b183d;
+  border: 4px solid #e9e7f5;
+  border-radius: 10px;
+  padding: 30px 40px;
+  color: #e9e7f5;
+  width: 520px;
+  text-align: center;
+  gap: 55px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Technology", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.team h3 {
+  margin: 5px 0 10px 0;
+  font-size: 28px; /* Bigger HOME / GUEST */
+}
+
+.scoreboard {
+  background-color: #000000; /* ✅ Fixed solid black background */
+  color: #ff4b4b;
+  font-size: 72px;
+  width: 180px;
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.6);
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+button {
+  background: transparent;
+  border: 2px solid #e9e7f5;
+  color: #e9e7f5;
+  font-size: 18px;
+  width: 45px;
+  height: 35px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-family: "Technology", sans-serif;
+}
+
+button:hover {
+  background: #e9e7f5;
+  color: #1b183d;
+}

@@ -1,0 +1,138 @@
+body {
+   color: #d5dde6;
+   text-align: center;
+   font-family: "Happy Monkey", system-ui;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.hero-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+}
+
+/* ACTIVITIES */
+.activities {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #e8f5f5;
+}
+
+.activities h2 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.activity-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.activity {
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+}
+
+.activity img {
+  width: 60px;
+  height: 60px;
+  border-radius: 70%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.activity h3 {
+  font-size: 1.1rem;
+  color: #005f73;
+  margin-bottom: 10px;
+}
+
+.activity p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* GUIDE SECTION */
+.guide-card {
+  background: white;
+  max-width: 380px;
+  margin: 60px auto;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.guide-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.guide-header {
+  background-color: #b3e6e8;
+  text-align: center;
+  font-weight: 600;
+  color: #004e63;
+  padding: 12px 0;
+  font-size: 1.1rem;
+}
+
+.guide-body {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+.guide-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.guide-info {
+  flex: 1;
+}
+
+.guote {
+  font-style: italic;
+  color: #180505;
+  margin-bottom: 8px;
+}
+
+.author {
+  font-weight: 600;
+  color: #004e63;
+  font-size: 0.95rem;
+}
