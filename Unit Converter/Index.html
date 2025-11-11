@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metric / Imperial Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="header">
+      <h2>Metric/Imperial Unit Conversion</h2>
+      <input id="value-input" type="number" step="any" value="20" />
+      <button id="convert-btn">Convert</button>
+    </section>
+
+    <section class="results">
+      <div class="result-card">
+        <h3>Length (Meters / Feet)</h3>
+        <!-- Empty at start -->
+        <p id="length-result">—</p>
+      </div>
+
+      <div class="result-card">
+        <h3>Volume (Liters / Gallons)</h3>
+        <!-- Empty at start -->
+        <p id="volume-result">—</p>
+      </div>
+
+      <div class="result-card">
+        <h3>Mass (Kilograms / Pounds)</h3>
+        <!-- Empty at start -->
+        <p id="mass-result">—</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
